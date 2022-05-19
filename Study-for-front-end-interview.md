@@ -4,6 +4,7 @@
 
 ### React
 - [React concurrent mode](https://medium.com/swlh/what-is-react-concurrent-mode-46989b5f15da)
+- [Strict Mode render twice](https://github.com/facebook/react/issues/15074)
 
 ### Recoil
 - [Recoil - 또 다른 React 상태 관리 라이브러리?](https://ui.toast.com/weekly-pick/ko_20200616)
